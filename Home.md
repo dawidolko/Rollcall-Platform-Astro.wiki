@@ -1,5 +1,7 @@
 # Rollcall
 
+![Rollcall: a picture of the project above a band with its logo, its name and rollcall.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/Rollcall-Platform-Astro/images/banner.jpg)
+
 Rollcall shows how Polish representatives vote. For every member of the Polish Sejm (term 10) and every Polish member of the European Parliament it lists their roll-call votes, how many votes they cast and how many of them differed from their club or group majority, with per-club breakdowns. It uses official records only: no scores, rankings or commentary.
 
 The site is fully static. A daily GitHub Actions job fetches fresh data from the Sejm API and the European Parliament Open Data Portal, commits JSON snapshots to the repository and triggers a new GitHub Pages deployment.
@@ -14,6 +16,10 @@ The site is fully static. A daily GitHub Actions job fetches fresh data from the
 - "Votes against the club majority" counted using each MP's club at the time of each Sejm vote
 - A data table next to every chart, source and update date on every screen
 - Polish and English under `/pl/` and `/en/` (same English URL slugs), light and dark themes, reduced-motion support, WCAG 2.2 AA tests with axe-core
+
+![Home page, light theme](https://raw.githubusercontent.com/dawidolko/Rollcall-Platform-Astro/main/docs/readme/home-light.webp)
+
+![The Sejm MP directory](https://raw.githubusercontent.com/dawidolko/Rollcall-Platform-Astro/main/docs/readme/members.webp)
 
 ## Tech stack
 

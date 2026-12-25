@@ -51,3 +51,5 @@ flowchart LR
 - For the Sejm the club comes from the vote record itself (club at the time of the vote).
 - The EP portal gives no group per vote date, so MEPs use their current group, and the UI says so.
 - Statistics live in `scripts/fetch/lib/stats.mjs` and are covered by unit tests.
+
+![A Sejm vote](https://raw.githubusercontent.com/dawidolko/Rollcall-Platform-Astro/main/docs/readme/vote.webp)
